@@ -30,6 +30,16 @@ window.PUBLICATIONS = [
 
   /* ---------------- Journal papers — under review ---------------- */
   {
+    id: "J11",
+    status: "under-review",
+    year: 2026,
+    authors: "Torrejón, L.M., Hess, S., Hancock, T.O., Sfeir, G.",
+    title: "Variational autoencoders for anomaly detection in choice modelling datasets",
+    venue: "arXiv preprint arXiv:2611.41652v1",
+    note: "Under review at Journal of Choice Modelling",
+    link: "https://doi.org/10.48550/arXiv.2611.41652",
+  },
+   {
     id: "J10",
     status: "under-review",
     year: 2026,
